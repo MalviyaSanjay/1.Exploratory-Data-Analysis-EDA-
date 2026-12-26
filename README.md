@@ -43,7 +43,7 @@ Superstore-Sales-EDA/
 ├── Dataset/
 │   └── Sample - Superstore.csv
 │
-├── Notebook/
+├── Notebooks/
 │   └── EDA_Analysis.ipynb
 │
 └── README.md
