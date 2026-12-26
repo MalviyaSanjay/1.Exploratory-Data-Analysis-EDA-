@@ -38,14 +38,17 @@ The dataset contains information about orders, customers, products, sales, profi
 ## Project Structure
 
 ```text
-Superstore-Sales-EDA/
+1.Exploratory-Data-Analysis-EDA-/
 │
 ├── Dataset/
 │   └── Sample - Superstore.csv
 │
-├── Notebook/
+├── Notebooks/
 │   └── EDA_Analysis.ipynb
 │
+├── .vscode/
+├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
