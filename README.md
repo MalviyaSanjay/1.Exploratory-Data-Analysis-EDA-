@@ -43,7 +43,7 @@ The dataset contains information about orders, customers, products, sales, profi
 ├── Dataset/
 │   └── Sample - Superstore.csv
 │
-├── Notebooks/
+├── Notebook/
 │   └── EDA_Analysis.ipynb
 │
 ├── .vscode/
